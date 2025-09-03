@@ -5,6 +5,10 @@ Data Structures** curriculum.\
 It demonstrates how to use **recursion** in JavaScript to convert a
 decimal number into its binary representation.
 
+## 📷 Preview
+
+![Decimal to Binary Converter Preview](preview.webp)
+
 ## 🚀 Features
 
 -   Converts any non-negative decimal number to binary

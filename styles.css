@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
 *,
 *::before,
 *::after {
@@ -8,6 +10,7 @@
 
 :root {
   --light-grey: #f5f6f7;
+  --dark-grey: #3d3d3d;
   --dark-blue: #1b1b32;
   --orange: #f1be32;
 }
@@ -16,12 +19,18 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-family: Menlo, Consolas, Monaco, Liberation Mono, Lucida Console,
-    monospace;
+  font-family: "Poppins", sans-serif;
   font-size: 1.125rem;
-  color: var(--light-grey);
+  color: var(--dark-blue);
   background-color: var(--dark-blue);
   padding: 0 4px;
+}
+
+.container {
+  background-color: #fff;
+  padding: 2rem 4rem;
+  margin: 3rem 0;
+  border-radius: 8px;
 }
 
 h1 {
@@ -36,6 +45,12 @@ h2 {
   margin: 20px 0;
 }
 
+p {
+  font-size: 0.8rem;
+  text-align: center;
+  margin: 10px 0;
+}
+
 .input-container {
   display: flex;
   flex-direction: column;
@@ -48,18 +63,19 @@ h2 {
 
 .input-container label {
   white-space: nowrap;
-  word-spacing: -6px;
 }
 
 .convert-btn {
   font-size: inherit;
   font-family: inherit;
   background-color: var(--orange);
+  color: var(--dark-grey);
+  font-weight: bo;
   width: 100%;
   height: 2rem;
-  padding: 0 6px;
+  padding: 0 8px;
   border: none;
-  border-radius: 2px;
+  border-radius: 4px;
   cursor: pointer;
 }
 
@@ -67,6 +83,8 @@ h2 {
   font-size: inherit;
   padding: 0.3rem;
   width: 100%;
+  border: 1px solid gray;
+  border-radius: 4px;
 }
 
 .output-container {
@@ -80,11 +98,12 @@ h2 {
   justify-content: center;
   font-size: 2rem;
   text-align: center;
-  min-height: 80px;
+  min-height: 60px;
   margin-block-start: 20px;
-  padding: 15px;
-  border: 2px solid var(--orange);
-  border-radius: 2px;
+  padding: 5px;
+  border: 1px solid gray;
+  border-radius: 6px;
+  background-color: #fff;
 }
 
 #animation-container {
@@ -94,8 +113,9 @@ h2 {
   gap: 1rem;
   margin-block-end: 1rem;
   min-height: 40vh;
-  border: 2px dashed var(--orange);
+  border-radius: 6px;
   padding: 1rem;
+  background-color: var(--dark-blue);
 }
 
 .animation-frame {
@@ -103,9 +123,11 @@ h2 {
     helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial,
     sans-serif;
   padding: 15px 10px;
-  border: 5px solid var(--orange);
+  color: var(--dark-grey);
+  border-radius: 6px;
   font-size: 1.2rem;
   text-align: center;
+  background-color: var(--orange);
 }
 
 @media screen and (min-width: 36em) {

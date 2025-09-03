@@ -8,26 +8,29 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <h1>
-      Decimal to Binary <br />
-      Converter
-    </h1>
-    <section class="input-container">
-      <label for="number-input">Enter a decimal number:</label>
-      <input
-        value=""
-        type="number"
-        name="decimal number input"
-        id="number-input"
-        class="number-input"
-      />
-      <button class="convert-btn" id="convert-btn">Convert</button>
-    </section>
-    <section class="output-container">
-      <output id="result" for="number-input"></output>
-      <h2>Call stack</h2>
-      <div id="animation-container"></div>
-    </section>
-    <script src="script.js"></script>
+    <div class="container">
+      <h1>
+        Decimal to Binary <br />
+        Converter
+      </h1>
+      <section class="input-container">
+        <label for="number-input">Enter a decimal number:</label>
+        <input
+          value=""
+          type="number"
+          name="decimal number input"
+          id="number-input"
+          class="number-input"
+        />
+        <button class="convert-btn" id="convert-btn">Convert</button>
+      </section>
+      <section class="output-container">
+        <output id="result" for="number-input"></output>
+        <h2>Call stack</h2>
+        <p>Enter the number 5 to see the call stack</p>
+        <div id="animation-container"></div>
+      </section>
+      <script src="script.js"></script>
+    </div>
   </body>
 </html>
